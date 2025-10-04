@@ -1,7 +1,42 @@
 # Dispositivos electrónicos
-## Microcontroladores
-## Modulos de Radio
-## Módulos LTE
+## Microcontrolador (STM32L073RZ)
+### Ubicación en el laboratorio
+Caja C (pequeña)
+
+### Datasheet/Manuales
+
+[Especificaciones de producto](https://drive.google.com/file/d/1oHNIPgKPn1SCHjLpkQ8qbCmZmj6Xt77C/view?usp=drive_link) (Características eléctricas, pinout, descripción funcional)
+
+[Manual de programación](https://drive.google.com/file/d/1-1_Mjx7QAxjX9PSP7bnwrft5AEabB0Pf/view?usp=drive_link) (Protocolos de comunicación, descripciones detalladas de comandos)
+
+[Manual de referencia](https://drive.google.com/file/d/19qqSEkkOy_1UFe5nq84T02QNPmys_MI0/view?usp=drive_link) (Descripción detallada de los componentes de la tarjeta)
+
+### Imágenes
+
+![Connectors](https://drive.google.com/file/d/1AY-6VafeCyoR8dql88W10CmWgVyMlfYM/view?usp=sharing)
+
+![Circuit diagram](https://drive.google.com/file/d/1j5JaXHH5yKU80PTs03Hezz2Ny0bAAhzC/view?usp=drive_link)
+
+
+### Recursos adicionales
+
+[Tienda ST](https://www.st.com/en/microcontrollers-microprocessors/stm32l073rz.html#documentation)
+
+
+
+## RFM69HCW
+* Datasheet/Manual
+* Ubicación en el laboratorio
+* Imágenes
+* Recursos adicionales
+
+
+## SIM7600G-H
+* Datasheet/Manual
+* Ubicación en el laboratorio
+* Imágenes
+* Recursos adicionales
+
 
 # Dispositivos mecánicos
 ## Antenas
