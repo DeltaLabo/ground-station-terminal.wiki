@@ -13,7 +13,7 @@ Caja C (pequeña)
 
 ### Imágenes
 
-![Connectors](https://drive.google.com/file/d/1AY-6VafeCyoR8dql88W10CmWgVyMlfYM/preview)
+![Connectors](https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM)
 
 ![Circuit diagram](https://drive.google.com/file/d/1j5JaXHH5yKU80PTs03Hezz2Ny0bAAhzC/view?usp=drive_link)
 
