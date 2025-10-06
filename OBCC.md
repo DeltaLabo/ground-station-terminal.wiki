@@ -5,7 +5,7 @@ Caja C (pequeña)
 
 ### Datasheet/Manuales
 
-| Enlace | Descripción|
+| Enlace | Descripción |
 |---------------|---------------|
 | [Especificaciones de producto](https://drive.google.com/file/d/1oHNIPgKPn1SCHjLpkQ8qbCmZmj6Xt77C/view?usp=drive_link) | Características eléctricas, pinout, descripción funcional |
 | [Manual de programación](https://drive.google.com/file/d/1-1_Mjx7QAxjX9PSP7bnwrft5AEabB0Pf/view?usp=drive_link)  | Protocolos de comunicación, descripciones detalladas de comandos |
@@ -22,9 +22,11 @@ Caja C (pequeña)
 
 ### Recursos adicionales
 
-[Tienda ST](https://www.st.com/en/microcontrollers-microprocessors/stm32l073rz.html#documentation)
+| Enlace | Descripción |
+|---------------|---------------|
+| [Tienda ST](https://www.st.com/en/microcontrollers-microprocessors/stm32l073rz.html#documentation) | |
+| [STM32Cube para VS Code](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone/software-development-tools/stm32cubevscode.html) | |
 
-[STM32Cube para VS Code](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone/software-development-tools/stm32cubevscode.html)
 
 **_Tutoriales_**
 | **Introducción a la tarjeta** |c|
