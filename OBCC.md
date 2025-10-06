@@ -5,17 +5,20 @@ Caja C (pequeña)
 
 ### Datasheet/Manuales
 
-[Especificaciones de producto](https://drive.google.com/file/d/1oHNIPgKPn1SCHjLpkQ8qbCmZmj6Xt77C/view?usp=drive_link) (Características eléctricas, pinout, descripción funcional)
+| Enlace | Descripción|
+|---------------|---------------|
+| [Especificaciones de producto](https://drive.google.com/file/d/1oHNIPgKPn1SCHjLpkQ8qbCmZmj6Xt77C/view?usp=drive_link) | Características eléctricas, pinout, descripción funcional |
+| [Manual de programación](https://drive.google.com/file/d/1-1_Mjx7QAxjX9PSP7bnwrft5AEabB0Pf/view?usp=drive_link)  | Protocolos de comunicación, descripciones detalladas de comandos |
+| [Manual de referencia](https://drive.google.com/file/d/19qqSEkkOy_1UFe5nq84T02QNPmys_MI0/view?usp=drive_link) | Descripción detallada de los componentes de la tarjeta |
 
-[Manual de programación](https://drive.google.com/file/d/1-1_Mjx7QAxjX9PSP7bnwrft5AEabB0Pf/view?usp=drive_link) (Protocolos de comunicación, descripciones detalladas de comandos)
 
-[Manual de referencia](https://drive.google.com/file/d/19qqSEkkOy_1UFe5nq84T02QNPmys_MI0/view?usp=drive_link) (Descripción detallada de los componentes de la tarjeta)
 
 ### Imágenes (Click para expandir)
+| **Diagrama de circuito** |.|
+|---------------|---------------|
+| <a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" align="center" width="200px" height="200px" title="Click to enlarge picture" /> | <a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
 
-<a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" align="center" width="200px" height="200px" title="Click to enlarge picture" />
 
-**Diagrama de circuito**
 
 ### Recursos adicionales
 
@@ -24,9 +27,12 @@ Caja C (pequeña)
 [STM32Cube para VS Code](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone/software-development-tools/stm32cubevscode.html)
 
 **_Tutoriales_**
+| **Introducción a la tarjeta** |c|
+|---------------|---------------|
+| <a href="http://www.youtube.com/watch?feature=player_embedded&v=hyZS2p1tW-g" target="_blank"><img src="http://img.youtube.com/vi/hyZS2p1tW-g/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a> | s|
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=hyZS2p1tW-g" target="_blank"><img src="http://img.youtube.com/vi/hyZS2p1tW-g/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+
 
 
 ## RFM69HCW
