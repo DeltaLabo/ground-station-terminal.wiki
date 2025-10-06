@@ -1,7 +1,7 @@
 # Diagrama de requerimientos
 
 
-<a href="https://drive.google.com/uc?export=view&id=1TBgJv3badA8VyZRGaqvGmio7RpWiqCqI"><img src="https://drive.google.com/uc?export=view&id=1TBgJv3badA8VyZRGaqvGmio7RpWiqCqI" align="center" width="200px" height="200px" title="Click to enlarge picture" />
+<a href="https://drive.google.com/uc?export=view&id=1TBgJv3badA8VyZRGaqvGmio7RpWiqCqI"><img src="https://drive.google.com/uc?export=view&id=1TBgJv3badA8VyZRGaqvGmio7RpWiqCqI" align="center" height="200px" title="Click to enlarge picture" />
 
 
 
