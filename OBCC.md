@@ -1,3 +1,10 @@
+# Diagrama de requerimientos
+
+
+
+
+
+
 # Dispositivos electrónicos
 ## Microcontrolador (STM32L073RZ)
 ### Ubicación en el laboratorio
