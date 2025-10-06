@@ -22,7 +22,7 @@ Caja C (pequeña)
 
 [Tienda ST](https://www.st.com/en/microcontrollers-microprocessors/stm32l073rz.html#documentation)
 
-[Tutoriales](https://www.youtube.com/watch?v=hyZS2p1tW-g&list=PLEBQazB0HUyRYuzfi4clXsKUSgorErmBv)
+**_Tutoriales_**
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=hyZS2p1tW-g" target="_blank"><img src="http://img.youtube.com/vi/hyZS2p1tW-g/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
