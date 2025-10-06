@@ -11,7 +11,7 @@ Caja C (pequeña)
 
 [Manual de referencia](https://drive.google.com/file/d/19qqSEkkOy_1UFe5nq84T02QNPmys_MI0/view?usp=drive_link) (Descripción detallada de los componentes de la tarjeta)
 
-### Imágenes
+### Imágenes (Click para expandir)
 
 <a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" align="center" width="200px" height="200px" title="Click to enlarge picture" />
 
