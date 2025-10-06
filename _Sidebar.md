@@ -1,9 +1,9 @@
 # Enlaces de interés
 
 
-<a href="https://drive.google.com/uc?export=view&id=16NB1Ems0iCanrOjZzOyadXU4YY-3GOIQ"><img src="https://drive.google.com/uc?export=view&id=16NB1Ems0iCanrOjZzOyadXU4YY-3GOIQ" width="100px" height="100px" align="center" title="Click to enlarge picture" />
+<a href="https://drive.google.com/uc?export=view&id=16NB1Ems0iCanrOjZzOyadXU4YY-3GOIQ"><img src="https://drive.google.com/uc?export=view&id=16NB1Ems0iCanrOjZzOyadXU4YY-3GOIQ" width="100px" align="center" title="Click to enlarge picture" />
 
-<a href="https://drive.google.com/uc?export=view&id=1bQjEdmJNV9nnx3TTKJRWfu1A00F5mA-W"><img src="https://drive.google.com/uc?export=view&id=1bQjEdmJNV9nnx3TTKJRWfu1A00F5mA-W" width="100px" height="100px" align="center" title="Click to enlarge picture" />
+<a href="https://drive.google.com/uc?export=view&id=1bQjEdmJNV9nnx3TTKJRWfu1A00F5mA-W"><img src="https://drive.google.com/uc?export=view&id=1bQjEdmJNV9nnx3TTKJRWfu1A00F5mA-W" width="100px" align="center" title="Click to enlarge picture" />
 
 
 ## Tutorial de Git con Visual Studio:
