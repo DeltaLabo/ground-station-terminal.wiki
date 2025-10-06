@@ -1,6 +1,5 @@
 # Enlaces de interés
-* Google Drive: 
-https://drive.google.com/drive/folders/1KsibuDzJjPgqx4Np4MKwiuLUn4kzc9RH?usp=sharing
+
 
 <a href="https://drive.google.com/uc?export=view&id=16NB1Ems0iCanrOjZzOyadXU4YY-3GOIQ"><img src="https://drive.google.com/uc?export=view&id=16NB1Ems0iCanrOjZzOyadXU4YY-3GOIQ" style="width: 20%; height: 20%" title="Click to enlarge picture" />
 
