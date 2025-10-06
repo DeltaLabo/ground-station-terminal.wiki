@@ -13,9 +13,9 @@ Caja C (pequeña)
 
 ### Imágenes
 
-**Diagrama de circuito**
-<a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" width="100px" height="100px" title="Click to enlarge picture" />
+<a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" align="center" width="200px" height="200px" title="Click to enlarge picture" />
 
+**Diagrama de circuito**
 
 ### Recursos adicionales
 
