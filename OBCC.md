@@ -36,7 +36,7 @@ Caja C (pequeña)
 
 
 **_Tutoriales_**
-| **Introducción a la tarjeta** |c|
+| **Introducción a la tarjeta** |**STM32Cube con VSCode**|
 |---------------|---------------|
 | <a href="http://www.youtube.com/watch?feature=player_embedded&v=hyZS2p1tW-g" target="_blank"><img src="http://img.youtube.com/vi/hyZS2p1tW-g/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=aWMni01XGeI" target="_blank"><img src="http://img.youtube.com/vi/aWMni01XGeI/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>|
 
