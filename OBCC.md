@@ -19,11 +19,10 @@ Caja C (pequeña)
 | [Manual de referencia](https://drive.google.com/file/d/19qqSEkkOy_1UFe5nq84T02QNPmys_MI0/view?usp=drive_link) | Descripción detallada de los componentes de la tarjeta |
 
 
-
 ### Imágenes (Click para expandir)
-| **Diagrama de circuito** |.|
+| **Vista general** |**Diagrama**|
 |---------------|---------------|
-| <a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" align="center" width="200px" height="200px" title="Click to enlarge picture" /> | <a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
+| <a href="https://drive.google.com/uc?export=view&id=1Yx6oohc3rRNLQDs3MgAOVunlSxF73zOo"><img src="https://drive.google.com/uc?export=view&id=1Yx6oohc3rRNLQDs3MgAOVunlSxF73zOo" align="center" width="200px" height="200px" title="Click to enlarge picture" /> | <a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
 
 
 
@@ -61,7 +60,7 @@ Caja D
 ### Imágenes (Click para expandir)
 | **Vista general** |**Diagrama**|
 |---------------|---------------|
-| <a href="https://drive.google.com/uc?export=view&id=13DtjfxxMjUVgfXHqpsGu_do-kMHn02FP"><img src="https://drive.google.com/uc?export=view&id=13DtjfxxMjUVgfXHqpsGu_do-kMHn02FP" align="center" width="200px" height="200px" title="Click to enlarge picture" /> | <a href="https://drive.google.com/uc?export=view&id=1XuuWfiSRrMR5q85oajqNlcZULo42j84G"><img src="https://drive.google.com/uc?export=view&id=1XuuWfiSRrMR5q85oajqNlcZULo42j84G" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
+| <a href="https://drive.google.com/uc?export=view&id=1W3T9y9mLZSseq9jcD3meytx0_Wr5_Sql"><img src="https://drive.google.com/uc?export=view&id=1W3T9y9mLZSseq9jcD3meytx0_Wr5_Sql" align="center" width="200px" height="200px" title="Click to enlarge picture" /> | <a href="https://drive.google.com/uc?export=view&id=1XuuWfiSRrMR5q85oajqNlcZULo42j84G"><img src="https://drive.google.com/uc?export=view&id=1XuuWfiSRrMR5q85oajqNlcZULo42j84G" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
 
 
 
