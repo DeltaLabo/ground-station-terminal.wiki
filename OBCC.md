@@ -14,7 +14,7 @@ Caja C (pequeña)
 
 ### Datasheet/Manuales
 
-| Enlace | Descripción |
+| **Enlace**| **Descripción**|
 |---------------|---------------|
 | [Especificaciones de producto](https://drive.google.com/file/d/1oHNIPgKPn1SCHjLpkQ8qbCmZmj6Xt77C/view?usp=drive_link) | Características eléctricas, pinout, descripción funcional |
 | [Manual de programación](https://drive.google.com/file/d/1-1_Mjx7QAxjX9PSP7bnwrft5AEabB0Pf/view?usp=drive_link)  | Protocolos de comunicación, descripciones detalladas de comandos |
@@ -30,13 +30,13 @@ Caja C (pequeña)
 
 ### Recursos adicionales
 
-| Enlace | Descripción |
+| **Enlace**| **Descripción**|
 |---------------|---------------|
 | [Tienda ST](https://www.st.com/en/microcontrollers-microprocessors/stm32l073rz.html#documentation) | Enlace de la tienda de la tarjeta con toda la documentación|
 | [STM32Cube para VS Code](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone/software-development-tools/stm32cubevscode.html) | Extensión del IDE para VS Code |
 
 
-**_Tutoriales_**
+### Tutoriales
 
 | **Introducción a la tarjeta** |**STM32Cube con VSCode**|
 |---------------|---------------|
@@ -59,7 +59,7 @@ Caja D
 
 ### Datasheet/Manuales
 
-| Enlace | Descripción |
+| **Enlace**| **Descripción**|
 |---------------|---------------|
 | [Especificaciones de producto](https://drive.google.com/file/d/1YFpLwyxajKDYiL6zu7yKoe1eymjd0sgJ/view?usp=drive_link) | Características eléctricas, pinout, descripción funcional |
 | [Descripción pinout](https://learn.adafruit.com/adafruit-rfm69hcw-and-rfm96-rfm95-rfm98-lora-packet-padio-breakouts/pinouts) | Descripción detallada de cada uno de los pines |
@@ -75,52 +75,61 @@ Caja D
 
 ### Recursos adicionales
 
-| Enlace | Descripción |
+| **Enlace**| **Descripción**|
 |---------------|---------------|
 | [Tienda Adafruit](https://www.adafruit.com/product/3071?srsltid=AfmBOooIsMCGFU1YKaBhjw8Gm1xZHD8l7b30-fEqIbVN_4WnecORwDSs) | Enlace de la tienda del módulo con toda la documentación|
 | [Implementación con Arduino](https://www.tecneu.com/blogs/tutoriales-de-electronica/tutorial-uso-del-modulo-rfm69hcw-con-arduino) | Implementación en código con Arduino. Investigar cómo se puede traducir a la tarjeta STM32 |
 
 
-**_Tutoriales_**
-| **Introducción a la tarjeta** |**STM32Cube con VSCode**|
+### Tutoriales
+| **Introducción a la tarjeta** |**Tutorial con Arduino**|
 |---------------|---------------|
-| <a href="http://www.youtube.com/watch?feature=player_embedded&v=ZIBbn3dTtm4&t" target="_blank"><img src="http://img.youtube.com/vi/ZIBbn3dTtm4&t/0.jpg"  width="240" height="180" border="10" /></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=3cDgH9U6aOY" target="_blank"><img src="http://img.youtube.com/vi/3cDgH9U6aOY/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>|
+| <a href="http://www.youtube.com/watch?feature=player_embedded&v=ZIBbn3dTtm4" target="_blank"><img src="http://img.youtube.com/vi/ZIBbn3dTtm4/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=3cDgH9U6aOY" target="_blank"><img src="http://img.youtube.com/vi/3cDgH9U6aOY/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>|
 
 
 
 ## Módulo LTE (SIM7600G-H)
+
+
 ### Ubicación en el laboratorio
-Caja C (pequeña)
+Caja D
+
 
 ### Datasheet/Manuales
 
-| Enlace | Descripción |
+| **Enlace**| **Descripción**|
 |---------------|---------------|
-| [Especificaciones de producto](https://drive.google.com/file/d/1oHNIPgKPn1SCHjLpkQ8qbCmZmj6Xt77C/view?usp=drive_link) | Características eléctricas, pinout, descripción funcional |
-| [Manual de programación](https://drive.google.com/file/d/1-1_Mjx7QAxjX9PSP7bnwrft5AEabB0Pf/view?usp=drive_link)  | Protocolos de comunicación, descripciones detalladas de comandos |
-| [Manual de referencia](https://drive.google.com/file/d/19qqSEkkOy_1UFe5nq84T02QNPmys_MI0/view?usp=drive_link) | Descripción detallada de los componentes de la tarjeta |
-
+| [Especificaciones de producto](https://drive.google.com/file/d/1YFpLwyxajKDYiL6zu7yKoe1eymjd0sgJ/view?usp=drive_link) | Características eléctricas, pinout, descripción funcional |
+| [Descripción pinout](https://learn.adafruit.com/adafruit-rfm69hcw-and-rfm96-rfm95-rfm98-lora-packet-padio-breakouts/pinouts) | Descripción detallada de cada uno de los pines |
+| [Librería compatible con STM32](https://github.com/brainelectronics/RFM69-STM32) | Librería para implementar RFM69 con STM32 |
 
 
 ### Imágenes (Click para expandir)
-| **Diagrama de circuito** |.|
-|---------------|---------------|
-| <a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" align="center" width="200px" height="200px" title="Click to enlarge picture" /> | <a href="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM"><img src="https://drive.google.com/uc?export=view&id=1AY-6VafeCyoR8dql88W10CmWgVyMlfYM" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
 
+| **Vista general** |**Diagrama**|
+|---------------|---------------|
+| <a href="https://drive.google.com/uc?export=view&id=1W3T9y9mLZSseq9jcD3meytx0_Wr5_Sql"><img src="https://drive.google.com/uc?export=view&id=1W3T9y9mLZSseq9jcD3meytx0_Wr5_Sql" align="center" width="200px" height="200px" title="Click to enlarge picture" /> | <a href="https://drive.google.com/uc?export=view&id=1XuuWfiSRrMR5q85oajqNlcZULo42j84G"><img src="https://drive.google.com/uc?export=view&id=1XuuWfiSRrMR5q85oajqNlcZULo42j84G" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
 
 
 ### Recursos adicionales
 
-| Enlace | Descripción |
+| **Enlace**| **Descripción**|
 |---------------|---------------|
-| [Tienda ST](https://www.st.com/en/microcontrollers-microprocessors/stm32l073rz.html#documentation) | Enlace de la tienda de la tarjeta con toda la documentación|
-| [STM32Cube para VS Code](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone/software-development-tools/stm32cubevscode.html) | Extensión del IDE para VS Code |
+| [Tienda Adafruit](https://www.adafruit.com/product/3071?srsltid=AfmBOooIsMCGFU1YKaBhjw8Gm1xZHD8l7b30-fEqIbVN_4WnecORwDSs) | Enlace de la tienda del módulo con toda la documentación|
+| [Implementación con Arduino](https://www.tecneu.com/blogs/tutoriales-de-electronica/tutorial-uso-del-modulo-rfm69hcw-con-arduino) | Implementación en código con Arduino. Investigar cómo se puede traducir a la tarjeta STM32 |
 
 
-**_Tutoriales_**
-| **Introducción al módulo ** |** Tutorial con Arduino **|
+### Tutoriales
+| **Introducción a la tarjeta** |**Tutorial con Arduino**|
 |---------------|---------------|
-| <a href="http://www.youtube.com/watch?feature=player_embedded&v=ZIBbn3dTtm4&t" target="_blank"><img src="http://img.youtube.com/vi/ZIBbn3dTtm4&t/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=aWMni01XGeI" target="_blank"><img src="http://img.youtube.com/vi/aWMni01XGeI/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>|
+| <a href="http://www.youtube.com/watch?feature=player_embedded&v=ZIBbn3dTtm4" target="_blank"><img src="http://img.youtube.com/vi/ZIBbn3dTtm4/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=3cDgH9U6aOY" target="_blank"><img src="http://img.youtube.com/vi/3cDgH9U6aOY/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>|
+
+
+
+
+
+
+
 
 
 # Dispositivos mecánicos
