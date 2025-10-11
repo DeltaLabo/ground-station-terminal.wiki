@@ -34,6 +34,7 @@ Caja C (pequeña)
 |---------------|---------------|
 | [Tienda ST](https://www.st.com/en/microcontrollers-microprocessors/stm32l073rz.html#documentation) | Enlace de la tienda de la tarjeta con toda la documentación|
 | [STM32Cube para VS Code](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone/software-development-tools/stm32cubevscode.html) | Extensión del IDE para VS Code |
+| [IDE](https://www.st.com/en/development-tools/stm32cubeide.html) | Enlace de descarga para el IDE de STM |
 
 
 ### Tutoriales
