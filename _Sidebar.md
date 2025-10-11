@@ -7,7 +7,8 @@
 
 ## Registro en GitHub Education
 [Enlace a la página de GitHub Education](https://github.com/education)
-**SEGUIR LAS INSTRUCCIONES PARA REDIMIR LA LICENSIA DE COPILOR PRO**
+
+**SEGUIR LAS INSTRUCCIONES PARA REDIMIR LA LICENCIA DE COPILOR PRO. TENER A MANO FOTO DEL CARNET.**
 
 ## Instalación de Git para Windows:
 [Página oficial de Git](https://git-scm.com/downloads)
