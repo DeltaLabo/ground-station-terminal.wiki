@@ -6,6 +6,8 @@
 <a href="https://itcr19.autodesk360.com/g/projects/20250929989638106/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uWWFmUndQeXRTUE9Gb2pjWnNDRElCQQ"><img src="https://drive.google.com/uc?export=view&id=1bQjEdmJNV9nnx3TTKJRWfu1A00F5mA-W" width="100px" align="center" title="Click to enlarge picture" />
 
 
+## Instalación de Git para Windows:
+[Página oficial de Git](https://git-scm.com/downloads)
 ## Tutorial de Git con Visual Studio:
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=i_23KUAEtUM" target="_blank"><img src="http://img.youtube.com/vi/i_23KUAEtUM/0.jpg" 
