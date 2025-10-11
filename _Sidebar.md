@@ -5,6 +5,9 @@
 
 <a href="https://itcr19.autodesk360.com/g/projects/20250929989638106/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uWWFmUndQeXRTUE9Gb2pjWnNDRElCQQ"><img src="https://drive.google.com/uc?export=view&id=1bQjEdmJNV9nnx3TTKJRWfu1A00F5mA-W" width="100px" align="center" title="Click to enlarge picture" />
 
+## Registro en GitHub Education
+[Enlace a la página de GitHub Education](https://github.com/education)
+**SEGUIR LAS INSTRUCCIONES PARA REDIMIR LA LICENSIA DE COPILOR PRO**
 
 ## Instalación de Git para Windows:
 [Página oficial de Git](https://git-scm.com/downloads)
