@@ -137,7 +137,7 @@ Caja ??
 | **Enlace**| **Descripción**|
 |---------------|---------------|
 | [Página principal](https://tarpn.net/t/nino-tnc/n9600a/n9600a4r3/n9600a4r3-assembly.html) | Guía de ensamblaje y uso |
-| [.](.) | . |
+| [Manual de operación](https://tarpn.net/t/nino-tnc/n9600a/n9600a_operation.html) | Manual |
 
 ### Imágenes (Click para expandir)
 
