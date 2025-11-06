@@ -120,14 +120,30 @@ Caja D
 | [Implementación con Arduino](https://www.tecneu.com/blogs/tutoriales-de-electronica/tutorial-uso-del-modulo-rfm69hcw-con-arduino) | Implementación en código con Arduino. Investigar cómo se puede traducir a la tarjeta STM32 |
 
 
-### Tutoriales
-| **Introducción a la tarjeta** |**Tutorial con Arduino**|
+
+
+
+
+
+
+## Módulo TNC (NinoTNC N9600A4r3)
+
+
+### Ubicación en el laboratorio
+Caja ??
+
+### Datasheet/Manuales
+
+| **Enlace**| **Descripción**|
 |---------------|---------------|
-| <a href="http://www.youtube.com/watch?feature=player_embedded&v=ZIBbn3dTtm4" target="_blank"><img src="http://img.youtube.com/vi/ZIBbn3dTtm4/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=3cDgH9U6aOY" target="_blank"><img src="http://img.youtube.com/vi/3cDgH9U6aOY/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>|
+| [Página principal](https://tarpn.net/t/nino-tnc/n9600a/n9600a4r3/n9600a4r3-assembly.html) | Guía de ensamblaje y uso |
+| [.](.) | . |
 
+### Imágenes (Click para expandir)
 
-
-
+| **Vista general** |**Diagrama**|
+|---------------|---------------|
+| <a href="https://drive.google.com/uc?export=view&id=1YKrIho6XLwOD7zH2yI2WEqt9W1EJK6zN"><img src="https://drive.google.com/uc?export=view&id=1YKrIho6XLwOD7zH2yI2WEqt9W1EJK6zN" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
 
 
 
