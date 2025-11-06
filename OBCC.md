@@ -144,7 +144,7 @@ Caja ??
 | **Vista general** |**Diagrama**|
 |---------------|---------------|
 | <a href="https://drive.google.com/uc?export=view&id=1YKrIho6XLwOD7zH2yI2WEqt9W1EJK6zN"><img src="https://drive.google.com/uc?export=view&id=1YKrIho6XLwOD7zH2yI2WEqt9W1EJK6zN" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
-
+<a href="https://drive.google.com/uc?export=view&id=1o9w1STYpixHLh0CiUJXsAu5cCtTaqqKg"><img src="https://drive.google.com/uc?export=view&id=1o9w1STYpixHLh0CiUJXsAu5cCtTaqqKg" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
 
 
 
