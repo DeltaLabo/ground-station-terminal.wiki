@@ -10,7 +10,7 @@
 
 ### Imágenes (Click para expandir)
 
-| **Vista general** |**Diagrama**|
+| **Vista general** |**Conector**|
 |---------------|---------------|
 | <a href="https://drive.google.com/uc?export=view&id=13M9yPD2_b3Ws02u__YEGaqBs8qH-V6_H"><img src="https://drive.google.com/uc?export=view&id=13M9yPD2_b3Ws02u__YEGaqBs8qH-V6_H" align="center" width="200px" height="200px" title="Click to enlarge picture" /> | <a href="https://drive.google.com/uc?export=view&id=1ymvyfnqYc1y3y3LYtfMCSYUtHquzg_fW"><img src="https://drive.google.com/uc?export=view&id=1ymvyfnqYc1y3y3LYtfMCSYUtHquzg_fW" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
 
