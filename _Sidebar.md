@@ -3,9 +3,10 @@
 ## Documento de requerimientos
 <a href="https://estudianteccr-my.sharepoint.com/:w:/g/personal/a_barrantes_2_estudiantec_cr/IQDI4D0094IKR6gdXFutHS6LAckynFZTQUt3tnQ87cXYDeA?e=KaNlCs"><img src="https://drive.google.com/uc?export=view&id=13bjdZgzZnmlGH45tZ4m_mzE62dDNBh1F" width="100px" align="center" title="Click to enlarge picture" />
 
-
+## Drive del proyecto
 <a href="https://drive.google.com/drive/folders/1KsibuDzJjPgqx4Np4MKwiuLUn4kzc9RH"><img src="https://drive.google.com/uc?export=view&id=16NB1Ems0iCanrOjZzOyadXU4YY-3GOIQ" width="100px" align="center" title="Click to enlarge picture" />
 
+##Acceso a Fusion en línea
 <a href="https://itcr19.autodesk360.com/g/projects/20250929989638106/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uWWFmUndQeXRTUE9Gb2pjWnNDRElCQQ"><img src="https://drive.google.com/uc?export=view&id=1bQjEdmJNV9nnx3TTKJRWfu1A00F5mA-W" width="100px" align="center" title="Click to enlarge picture" />
 
 ## Registro en GitHub Education
