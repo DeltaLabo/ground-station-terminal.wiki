@@ -1,5 +1,8 @@
 # Enlaces de interés
 
+## Documento de requerimientos
+<a href="https://estudianteccr-my.sharepoint.com/:w:/g/personal/a_barrantes_2_estudiantec_cr/IQDI4D0094IKR6gdXFutHS6LAckynFZTQUt3tnQ87cXYDeA?e=KaNlCs"><img src="https://drive.google.com/uc?export=view&id=13bjdZgzZnmlGH45tZ4m_mzE62dDNBh1F" width="100px" align="center" title="Click to enlarge picture" />
+
 
 <a href="https://drive.google.com/drive/folders/1KsibuDzJjPgqx4Np4MKwiuLUn4kzc9RH"><img src="https://drive.google.com/uc?export=view&id=16NB1Ems0iCanrOjZzOyadXU4YY-3GOIQ" width="100px" align="center" title="Click to enlarge picture" />
 
