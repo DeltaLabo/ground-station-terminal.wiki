@@ -134,13 +134,12 @@ Caja D
 
 | **Elemento**| **Descripción**| **Imagen** |
 |---------------|---------------|---------------|
-| [Cable VGA (Hembra) - 2 pin K type AUX (Macho)](https://es.aliexpress.com/item/1005004807610571.html?gatewayAdapt=glo2esp) | Conector Baofeng a TNC | <a href="https://drive.google.com/uc?export=view&id=1o9w1STYpixHLh0CiUJXsAu5cCtTaqqKg"><img src="https://drive.google.com/uc?export=view&id=1o9w1STYpixHLh0CiUJXsAu5cCtTaqqKg" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
+| [Cable VGA (Hembra) - 2 pin K type AUX (Macho)](https://es.aliexpress.com/item/1005004807610571.html?gatewayAdapt=glo2esp) | Conector Baofeng a TNC | <a href="https://drive.google.com/uc?export=view&id=1VStCFckOwwfsln9AErODvDl20uzHQ6ZN"><img src="https://drive.google.com/uc?export=view&id=1VStCFckOwwfsln9AErODvDl20uzHQ6ZN" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
 | [Manual de operación](https://tarpn.net/t/nino-tnc/n9600a/n9600a_operation.html) | Manual |
 
 * Cable VGA (Hembra) - 2 pin K type AUX (Macho)
 * USB A (Macho) - USB B (Macho)
 
-https://drive.google.com/file/d/1VStCFckOwwfsln9AErODvDl20uzHQ6ZN/view?usp=drivesdk
 
 ### Ubicación en el laboratorio
 Caja Proyecto GST
