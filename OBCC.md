@@ -135,7 +135,7 @@ Caja D
 | **Elemento**| **Descripción**| **Imagen** |
 |---------------|---------------|---------------|
 | [Cable VGA (Hembra) - 2 pin K type AUX (Macho)](https://es.aliexpress.com/item/1005004807610571.html?gatewayAdapt=glo2esp) | Conector Baofeng a TNC | <a href="https://drive.google.com/uc?export=view&id=1VStCFckOwwfsln9AErODvDl20uzHQ6ZN"><img src="https://drive.google.com/uc?export=view&id=1VStCFckOwwfsln9AErODvDl20uzHQ6ZN" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
-| [Manual de operación](https://tarpn.net/t/nino-tnc/n9600a/n9600a_operation.html) | Manual |
+| [Adaptador VGA gender-changer](https://es.aliexpress.com/item/32845888202.html) | Adaptador para poder conectar las dos entradas VGA hembra | <a href="https://drive.google.com/uc?export=view&id=1xHATappRsRmGW3skCTCl09rK0H0wAhsI"><img src="https://drive.google.com/uc?export=view&id=1xHATappRsRmGW3skCTCl09rK0H0wAhsI" align="center" width="200px" height="200px" title="Click to enlarge picture" /> |
 
 * Cable VGA (Hembra) - 2 pin K type AUX (Macho)
 * USB A (Macho) - USB B (Macho)
